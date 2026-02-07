@@ -91,4 +91,4 @@ App Tracking Transparency（ATT）による
 
 ## 8. 制定日
 
-- 制定日：2026年◯月◯日
+- 制定日：2026年2月7日
